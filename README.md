@@ -1,4 +1,4 @@
-# Check my personal website out!
+# Check my personal website w/ my Portfolio out!
 
 inabaamanat.com 
 
